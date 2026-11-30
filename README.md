@@ -58,6 +58,21 @@ ml-zoomcamp2026/
 ├── 📁 4-evaluation/           # Module 4: Evaluation Metrics, ROC-AUC, Precision/Recall & Cross-Validation
 │   ├── homework-wk4.ipynb
 │   └── homework-wk4.md
+├── 📁 5-deployment/           # Module 5: Model Deployment, Flask, Docker & Cloud
+│   ├── code/
+│   ├── homework/
+│   └── workshop/
+├── 📁 6-trees/                # Module 6: Decision Trees, Random Forests & XGBoost
+│   ├── homework/
+│   └── notebook.ipynb
+├── 📁 7-projects/             # Midterm Project: End-to-End ML Pipeline
+│   └── midterm-supplier-risk/
+├── 📁 08-deep-learning/       # Module 8: Neural Networks, PyTorch CNNs & Data Augmentation
+│   ├── homework/
+│   │   ├── homework-wk8.ipynb
+│   │   └── homework8-answers.md
+│   ├── notebook.ipynb
+│   └── pytorch/
 ├── 📄 .gitignore              # Git ignore rules
 └── 📄 README.md               # Main course & repository documentation
 ```

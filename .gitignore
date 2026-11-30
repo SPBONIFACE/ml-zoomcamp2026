@@ -8,3 +8,9 @@ __pycache__/
 # Course internal guidance docs
 project-roadmap.md
 missing_value_playbook.md
+
+# Datasets and large binary archives
+*.zip
+clothing-dataset-small/
+08-deep-learning/homework/data/
+
