@@ -67,7 +67,7 @@ ml-zoomcamp2026/
 │   └── notebook.ipynb
 ├── 📁 7-projects/             # Midterm Project: End-to-End ML Pipeline
 │   └── midterm-supplier-risk/
-├── 📁 08-deep-learning/       # Module 8: Neural Networks, PyTorch CNNs & Data Augmentation
+├── 📁 8-deep-learning/        # Module 8: Neural Networks, PyTorch CNNs & Data Augmentation
 │   ├── homework/
 │   │   ├── homework-wk8.ipynb
 │   │   └── homework8-answers.md

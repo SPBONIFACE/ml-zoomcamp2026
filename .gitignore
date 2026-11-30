@@ -12,5 +12,6 @@ missing_value_playbook.md
 # Datasets and large binary archives
 *.zip
 clothing-dataset-small/
+8-deep-learning/homework/data/
 08-deep-learning/homework/data/
 
